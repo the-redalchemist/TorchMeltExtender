@@ -1,0 +1,6 @@
+name: TorchMeltExtender
+version: ${project.version}
+main: ch.wyss.torchmeltextender.TorchMeltExtender
+api-version: '1.21'
+authors: [ Julien Wyss ]
+description: Extends the snow melting radius of torches in snowy biomes

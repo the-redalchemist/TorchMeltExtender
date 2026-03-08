@@ -1,0 +1,37 @@
+# The maximum melting radius around a torch.
+useCustomMeltingRadius: true
+meltingRadius: 4
+checkLineOfSight: true
+
+# The snow around the torch will melt at a random time between the min and max melting time.
+# The time is in ticks, 20 ticks = 1 second.
+# The time is calculated for each snow block separately.
+# This only does affect the snow outside the natural melting radius of a torch with the default of 2 blocks around it.
+minMeltingTime: 40
+maxMeltingTime: 120
+
+# Checks all the loaded chunks if there is a torch inside when the snowing stops and melts the snow in the melting radius.
+# This could potentially cause lag if there are a lot of players in the server and a lot of chunks with torches inside of snowy bioms.
+checkChunksOnWeatherChange: true
+
+snowy_biomes:
+  always_snowy:
+    - SNOWY_PLAINS
+    - SNOWY_SLOPES
+    - SNOWY_BEACH
+    - SNOWY_TAIGA
+    - ICE_SPIKES
+    - FROZEN_PEAKS
+    - JAGGED_PEAKS
+    - FROZEN_OCEAN
+    - FROZEN_RIVER
+    - GROVE
+    - DEEP_FROZEN_OCEAN
+  height_restricted:
+    WINDSWEPT_HILLS: 113
+    WINDSWEPT_GRAVELLY_HILLS: 113
+    WINDSWEPT_FOREST: 113
+    STONY_SHORE: 113
+    TAIGA: 153
+    OLD_GROWTH_SPRUCE_TAIGA: 153
+    OLD_GROWTH_PINE_TAIGA: 193
